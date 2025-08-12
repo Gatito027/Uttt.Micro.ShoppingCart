@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Uttt.Micro.ShoppingCart", "Uttt.Micro.ShoppingCar\Uttt.Micro.ShoppingCart.csproj", "{2EE74348-564A-4759-887F-6EE4BDB09259}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EE74348-564A-4759-887F-6EE4BDB09259}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EE74348-564A-4759-887F-6EE4BDB09259}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EE74348-564A-4759-887F-6EE4BDB09259}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EE74348-564A-4759-887F-6EE4BDB09259}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7728E8F7-41F5-48AF-9310-85136F5182BE}
+	EndGlobalSection
+EndGlobal

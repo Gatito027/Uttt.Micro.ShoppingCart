@@ -1,0 +1,6 @@
+@Uttt.Micro.ShoppingCar_HostAddress = http://localhost:5096
+
+GET {{Uttt.Micro.ShoppingCar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
